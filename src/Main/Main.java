@@ -62,8 +62,7 @@ public class Main {
             System.out.println("1. Manage User");
             System.out.println("2. Manage Products");
             System.out.println("3. Manage Orders");
-            System.out.println("4. Reports");
-            System.out.println("5. Logout");
+            System.out.println("4. Logout");
 
             System.out.print("\nchoose an option: ");
             String option = Main.inp.nextLine();
@@ -86,7 +85,7 @@ public class Main {
                     mo.manageOrder();
                     break;
                     
-                case "5":
+                case "4":
                     main(null);return;
             }
             System.out.print("\nDo you want to continue? (yes/no): ");
